@@ -1,10 +1,13 @@
 # AI vs Human
 
+> [!IMPORTANT]
+> This project was discontinued in December 2026. The website is offline and this repository is archived. The code stays available under the MIT License.
+
 **Visualize the authorship DNA of open source software.**
 
 AI vs Human is a modern dashboard that analyzes GitHub repositories to reveal the real breakdown of contributions. We distinguish between human handcrafted code, AI-assisted commits (Copilot, Claude Code, Cursor, etc.), and automated maintenance bots.
 
-[Live Demo: aivshuman.dev](https://aivshuman.dev)
+[Read about the project](https://thedaviddias.com/projects/ai-vs-human)
 
 ## 🚀 Features
 
