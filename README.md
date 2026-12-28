@@ -7,7 +7,7 @@
 
 AI vs Human is a modern dashboard that analyzes GitHub repositories to reveal the real breakdown of contributions. We distinguish between human handcrafted code, AI-assisted commits (Copilot, Claude Code, Cursor, etc.), and automated maintenance bots.
 
-[Read about the project](https://thedaviddias.com/projects/ai-vs-human)
+[More projects by David Dias](https://thedaviddias.com/projects)
 
 ## 🚀 Features
 

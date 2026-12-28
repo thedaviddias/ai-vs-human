@@ -2,8 +2,8 @@
   "redirects": [
     {
       "source": "/:path(.*)",
-      "destination": "https://thedaviddias.com/projects/ai-vs-human",
-      "permanent": true
+      "destination": "https://thedaviddias.com/projects",
+      "permanent": false
     }
   ],
   "git": {
